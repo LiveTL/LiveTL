@@ -48,7 +48,7 @@
     "yt-iframe-noremote": "^1.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.0.0",
+    "@babel/core": "^7.29.17",
     "@babel/preset-env": "^7.15.6",
     "@fullhuman/postcss-purgecss": "^4.0.3",
     "@rollup/plugin-alias": "^4.0.2",
