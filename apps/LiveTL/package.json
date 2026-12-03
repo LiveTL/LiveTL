@@ -54,7 +54,7 @@
     "@rollup/plugin-alias": "^4.0.2",
     "@sveltejs/vite-plugin-svelte": "^1.2.0",
     "@testing-library/dom": "^8.5.0",
-    "@testing-library/jest-dom": "^5.11.9",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/svelte": "^3.0.3",
     "@testing-library/user-event": "^13.2.1",
     "@tsconfig/svelte": "^2.0.1",
