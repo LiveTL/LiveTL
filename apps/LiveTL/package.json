@@ -73,7 +73,7 @@
     "postinstall-postinstall": "^2.1.0",
     "request": "2.88.2",
     "rollup-plugin-copy": "^3.4.0",
-    "sass": "^1.32.8",
+    "sass": "1.108.2",
     "sha-1": "^1.0.0",
     "svelte": "3.59.2",
     "svelte-check": "^2.8.0",
