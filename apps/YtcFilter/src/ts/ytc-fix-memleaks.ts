@@ -6,10 +6,11 @@ declare global {
 }
 
 /**
- * Modified TypeScript version of "Workaround For Youtube Chat Memory Leaks" by
- * laversheet (https://twitter.com/laversheet).
+ * Modified TypeScript version of "Workaround For Youtube Chat Memory Leaks" by laversheet
+ * (https://twitter.com/laversheet).
  *
  * Original userscript: https://greasyfork.org/en/scripts/422206-workaround-for-youtube-chat-memory-leaks/code
+ *
  * @license BSD-3-Clause https://opensource.org/licenses/BSD-3-Clause
  */
 export function fixLeaks(): boolean {
