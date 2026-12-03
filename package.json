@@ -46,7 +46,7 @@
     "eslint-plugin-promise": "^6.6.0",
     "eslint-plugin-svelte3": "^3.4.1",
     "oxfmt": "^0.62.0",
-    "svelte": "3.59.2",
+    "svelte": "5.55.7",
     "turbo": "2.10.9",
     "vite-plugin-zip-pack": "1.0.7"
   },
