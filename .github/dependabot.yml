@@ -1,0 +1,13 @@
+version: 2
+
+updates:
+  - package-ecosystem: 'npm'
+    directory: '/'
+    versioning-strategy: 'increase-if-necessary'
+    cooldown:
+      default-days: 3
+    ignore:
+      # TODO: we can allow these once we manage to upgrade things
+      - dependency-name: 'smelte'
+      - dependency-name: 'svelte'
+      - dependency-name: 'vite-plugin-web-extension'
